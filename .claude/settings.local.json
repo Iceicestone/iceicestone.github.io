@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(whois icestone.com)",
+      "Bash(nslookup icestone.com)",
+      "WebFetch(domain:icestone.com)",
+      "Bash(curl -sI https://icestone.com)",
+      "Bash(curl *)",
+      "Bash(lsof -ti:8080)",
+      "Bash(xargs kill)",
+      "Bash(python3 *)",
+      "Bash(/usr/libexec/ApplicationFirewall/socketfilterfw *)",
+      "Bash(python3 -c ' *)",
+      "Bash(brew list *)",
+      "Bash(npx --version)",
+      "Bash(npx localtunnel *)",
+      "Bash(brew --version)",
+      "Bash(curl -sL -o /tmp/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-darwin-amd64.tgz)",
+      "Read(//private/tmp/**)",
+      "Bash(tar -xzf cloudflared)",
+      "Bash(mv /tmp/cloudflared /tmp/cloudflared.tgz)",
+      "Bash(tar -xzf cloudflared.tgz)",
+      "Bash(cp /tmp/cloudflared /usr/local/bin/cloudflared)",
+      "Bash(chmod +x /usr/local/bin/cloudflared)",
+      "Bash(cloudflared --version)",
+      "Bash(mkdir -p ~/bin)",
+      "Bash(cp /tmp/cloudflared ~/bin/cloudflared)",
+      "Bash(chmod +x ~/bin/cloudflared)",
+      "Bash(~/bin/cloudflared --version)",
+      "Bash(pkill -f \"localtunnel\")",
+      "Bash(~/bin/cloudflared tunnel *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}

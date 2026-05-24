@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl *)",
+      "Bash(whois *)",
+      "Bash(nslookup *)",
+      "Bash(open *)",
+      "Bash(python3 -m http.server *)"
+    ]
+  }
+}
